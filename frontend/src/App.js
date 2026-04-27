@@ -15,6 +15,7 @@ import Register from "@/pages/platform/Register";
 import Login from "@/pages/platform/Login";
 import Dashboard from "@/pages/platform/Dashboard";
 import SuperAdmin from "@/pages/platform/SuperAdmin";
+import DownloadPage from "@/pages/platform/Download";
 
 import AdminOverview from "@/pages/tenant/admin/Overview";
 import AdminTeam from "@/pages/tenant/admin/Team";
@@ -63,6 +64,7 @@ function App() {
               <Route path="/login" element={<Login />} />
               <Route path="/dashboard" element={<RequireAuth><Dashboard /></RequireAuth>} />
               <Route path="/super-admin" element={<RequireAuth><SuperAdmin /></RequireAuth>} />
+              <Route path="/download" element={<DownloadPage />} />
             </Route>
 
             {/* Tenant admin */}
