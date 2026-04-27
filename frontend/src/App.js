@@ -16,6 +16,7 @@ import Login from "@/pages/platform/Login";
 import Dashboard from "@/pages/platform/Dashboard";
 import SuperAdmin from "@/pages/platform/SuperAdmin";
 import DownloadPage from "@/pages/platform/Download";
+import CodePage from "@/pages/platform/Code";
 
 import AdminOverview from "@/pages/tenant/admin/Overview";
 import AdminTeam from "@/pages/tenant/admin/Team";
@@ -66,6 +67,9 @@ function App() {
               <Route path="/super-admin" element={<RequireAuth><SuperAdmin /></RequireAuth>} />
               <Route path="/download" element={<DownloadPage />} />
             </Route>
+
+            {/* Code browser (no layout — full screen) */}
+            <Route path="/code" element={<CodePage />} />
 
             {/* Tenant admin */}
             <Route path="/t/:websiteId/admin" element={<ScopeGate needAdmin><TenantAdminLayout /></ScopeGate>}>

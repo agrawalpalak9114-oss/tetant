@@ -86,6 +86,7 @@ const PlatformLayout = () => {
           <Brand />
           <p className="text-sm text-neutral-500">© 2026 MyPlatform. Built for every business.</p>
           <div className="flex gap-5 text-sm text-neutral-500">
+            <Link to="/code" data-testid="footer-code" className="hover:text-emerald-700 font-semibold">Browse Code</Link>
             <Link to="/download" data-testid="footer-download" className="hover:text-emerald-700 font-semibold">Download Source</Link>
             <a href="#" className="hover:text-emerald-700">Docs</a>
             <a href="#" className="hover:text-emerald-700">Privacy</a>
